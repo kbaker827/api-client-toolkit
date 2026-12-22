@@ -1,5 +1,7 @@
 # api-client-toolkit
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 OpenClaw skill toolkit with reusable API client patterns extracted from 5+ tools via Ralph Loop.
 
 ## Contents
